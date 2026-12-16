@@ -6,6 +6,7 @@
 
     .body {
         width: 100%;
+        background-size: cover;
     }
 }
 
@@ -18,6 +19,7 @@
     .body {
         width: 60%;
         margin-left: 20%;
+        background-size: cover;
     }
 }
 
@@ -30,23 +32,21 @@
     .body {
         width: 50%;
         margin-left: 25%;
+        background-size: contain;
     }
 }
 
 html {
-    background-image: url(./images/NixxiBlur.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    background-color: #212121;
     margin: 0px;
     padding: 0%;
     font-size: 18px;
 }
 
 .body {
-    background-image: url(./images/Nixxi.PNG);
-    background-size: cover;
+    background-image: url(./images/Nixxi.jpg);
     background-position: center;
+    background-repeat: no-repeat;
 }
 
 .content {
@@ -76,16 +76,16 @@ h1 {
     padding: 10px 0;
     width: 70%;
     margin-left: 15%;
-    background-color: #A8CDBB;
-    border: 1px solid #A8CDBB;
+    background-color: #2B2B2B;
+    border: 1px solid #2B2B2B;
     border-radius: 10px;
-    color: black;
+    color: #f5f6f9;
 }
 
 .ofButton:hover {
-    color: #A8CDBB;
-    background-color: black;
-    border: 1px solid #A8CDBB;
+    color: #2B2B2B;
+    background-color: #f5f6f9;
+    border: 1px solid #2B2B2B;
 }
 
 #of {
