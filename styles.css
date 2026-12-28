@@ -70,7 +70,7 @@ h1 {
     margin-bottom: 0;
 }
 
-.ofButton {
+.mainButton {
     margin-top: 20px;
     margin-bottom: 20px;
     padding: 10px 0;
@@ -82,13 +82,13 @@ h1 {
     color: #f5f6f9;
 }
 
-.ofButton:hover {
+.mainButton:hover {
     color: #2B2B2B;
     background-color: #f5f6f9;
     border: 1px solid #2B2B2B;
 }
 
-#of {
+#main {
     display: flex;
     align-items: center;
     justify-content: center;
